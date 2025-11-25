@@ -1,0 +1,15 @@
+# ruff.toml
+line-length = 120
+
+[lint]
+# Pilih rule
+select = ["E", "F", "W", "I", "N", "D"]
+
+# Matikan warning yang mengganggu
+ignore = [
+    "D100", "D101", "D102", "D103", "D104", "D105", # Missing docs
+    "D205", # Blank line
+    "D401",  # Imperative mood
+    "D203",  # one-blank-line-before-class (incompatible with D211)
+    "D213",
+]
